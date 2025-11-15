@@ -1,0 +1,166 @@
+{
+  "project_info": {
+    "project_number": "16326395855",
+    "project_id": "petlover-md",
+    "storage_bucket": "petlover-md.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16326395855:android:92f91d81a00cd8059b34ba",
+        "android_client_info": {
+          "package_name": "com.example.petlover"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "16326395855-i0fdm2tq2bm2k67cde0ij6lja96qq5t9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.petlover",
+            "certificate_hash": "a03995ff4a17cfb8af2aafa4472e04adc3dd4265"
+          }
+        },
+        {
+          "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFos1JcAsrJI7apsYlR3SU5JmbJ9sSqAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "16326395855-69egpub1k2kuvj3gf20k6psc5mus4vpo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.petlover.ecommercePetlover"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16326395855:android:4386051364dbb22a9b34ba",
+        "android_client_info": {
+          "package_name": "com.petlover.ecommerce_petlover"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "16326395855-20df2d3iqnrp8v30l7a5era1a2k439nd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.petlover.ecommerce_petlover",
+            "certificate_hash": "a03995ff4a17cfb8af2aafa4472e04adc3dd4265"
+          }
+        },
+        {
+          "client_id": "16326395855-ho25qqtr6p9o7e6ht8flc5a1jd5ha27v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.petlover.ecommerce_petlover",
+            "certificate_hash": "550f233ae2a9b1e196d2f3c185eb365212927d5c"
+          }
+        },
+        {
+          "client_id": "16326395855-o829l9hifnr5ham2uhdsp6c3a56mjmh6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.petlover.ecommerce_petlover",
+            "certificate_hash": "daa93c4ee00bdac916ec7ae08f2f82797a5d1b78"
+          }
+        },
+        {
+          "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFos1JcAsrJI7apsYlR3SU5JmbJ9sSqAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "16326395855-69egpub1k2kuvj3gf20k6psc5mus4vpo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.petlover.ecommercePetlover"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16326395855:android:fd095906060aff9e9b34ba",
+        "android_client_info": {
+          "package_name": "com.petlover.marechal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "16326395855-ilqtk2ffon6onl2i195mq3gcf7mp2tco.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.petlover.marechal",
+            "certificate_hash": "749e6031ca9e2e5dcdddd3613543bc6e9650b9a2"
+          }
+        },
+        {
+          "client_id": "16326395855-prafvt7u79u2i5kp9cuedehhontqrurg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.petlover.marechal",
+            "certificate_hash": "76fd928e99d4561008d76b1f3e2eec6d7aba6cfd"
+          }
+        },
+        {
+          "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFos1JcAsrJI7apsYlR3SU5JmbJ9sSqAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "16326395855-73fqaeok04gnl9jbb231ubh3jg4pmr3m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "16326395855-69egpub1k2kuvj3gf20k6psc5mus4vpo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.petlover.ecommercePetlover"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
